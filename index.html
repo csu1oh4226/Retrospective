@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPT 회고</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>KPT 회고</h1>
+            <p class="subtitle">Keep, Problem, Try를 활용한 회고</p>
+        </header>
+
+        <div class="retro-section">
+            <div class="section-header">
+                <h2>📝 Keep (유지할 것)</h2>
+                <p class="section-desc">잘 되고 있는 것, 계속 유지하고 싶은 것</p>
+            </div>
+            <div class="input-group">
+                <textarea id="keep-input" placeholder="잘 되고 있는 것들을 작성해주세요..."></textarea>
+                <button class="add-btn" onclick="addItem('keep')">추가</button>
+            </div>
+            <ul id="keep-list" class="item-list"></ul>
+        </div>
+
+        <div class="retro-section">
+            <div class="section-header">
+                <h2>⚠️ Problem (문제점)</h2>
+                <p class="section-desc">개선이 필요한 문제점이나 어려웠던 점</p>
+            </div>
+            <div class="input-group">
+                <textarea id="problem-input" placeholder="문제점이나 개선이 필요한 부분을 작성해주세요..."></textarea>
+                <button class="add-btn" onclick="addItem('problem')">추가</button>
+            </div>
+            <ul id="problem-list" class="item-list"></ul>
+        </div>
+
+        <div class="retro-section">
+            <div class="section-header">
+                <h2>🚀 Try (시도할 것)</h2>
+                <p class="section-desc">다음에 시도해볼 개선 방안이나 액션 아이템</p>
+            </div>
+            <div class="input-group">
+                <textarea id="try-input" placeholder="시도해볼 개선 방안을 작성해주세요..."></textarea>
+                <button class="add-btn" onclick="addItem('try')">추가</button>
+            </div>
+            <ul id="try-list" class="item-list"></ul>
+        </div>
+
+        <div class="action-buttons">
+            <button class="btn btn-secondary" onclick="clearAll()">전체 삭제</button>
+            <button class="btn btn-primary" onclick="exportData()">내보내기</button>
+            <button class="btn btn-success" onclick="importData()">불러오기</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
